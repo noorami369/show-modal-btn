@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modal BTN</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./output.css" />
+  </head>
+  <body class="bg-[#0f172a] h-[100vh]">
+    <main class="flex justify-center">
+      <button
+        id="open-modal"
+        class="flex bg-transparent text-white border-2 border-solid border-[#0ea5ea] text-[24px] font-medium px-[36px] py-[16px] rounded-[50px] cursor-pointer mt-[50px] hover:bg-gradient-to-r from-[#0ea5ea] via-[#94ffdae6] to-[#0ea5ea]"
+      >
+        Show Modal
+      </button>
+      <section
+        id="backdrop"
+        class="hide fixed z-20 w-full h-full top-0 left-0 backdrop-blur-sm"
+      ></section>
+      <section
+        id="show-modal"
+        class="hide bg-[#131c31] border-1 border-solid border-[#222f43] w-[640px] top-1/2 left-1/2 -translate-1/2 absolute z-30 rounded-[20px]"
+      >
+        <div class="flex flex-col gap-[20px] relative text-[#b9e0f2] p-[60px]">
+          <p class="text-[26px] font-bold">Modal Title</p>
+          <p class="text-[18px]">
+            Woo-hoo, you're reading this text in a modal!
+          </p>
+        </div>
+        <div class="absolute top-7 right-7">
+          <svg
+            id="close-modal"
+            width="24px"
+            height="24px"
+            viewBox="0 0 100 100"
+            xmlns="http://www.w3.org/2000/svg"
+            version="1.1"
+            class="cursor-pointer"
+          >
+            <path
+              style="fill: #ffffff; stroke: #222222; stroke-width: 4"
+              d="M 20,4 3,21 33,50 3,80 20,97 49,67 79,97 95,80 65,50 95,20 80,4 50,34 z"
+            />
+          </svg>
+        </div>
+      </section>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>
